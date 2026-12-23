@@ -56,14 +56,16 @@ check that tables survived; if not, read them from the page.
   values. Check also that every work cited is in the references.
 - **Public facts the plan depends on,** such as election dates. Search for
   the fact alone, prefer an official page, and give the source in the report.
-- **Eligibility.** PhD defence date and time commitment, section 6 of the
-  rubric. If they are not in the draft, just say so.
+- **Eligibility.** PhD defence date and time commitment (section 6 of the
+  rubric), and whether the call is still open (section 10). If something is
+  not in the draft, just say so.
 
 ## 3. One careful reading
 
 Give a fresh reader (a subagent, if you have one, on the strongest model)
 only the text between the marker lines of `basic/prompt.md`, the draft and
-the stage. Do not mention what you found in step 2. One reading is enough:
+the stage. A marker line contains nothing but the marker; the introduction
+of that file mentions the markers too. Do not mention what you found in step 2. One reading is enough:
 in our own experiment, authors of economics papers preferred a single pass
 to a debate among agents. Grant proposals were not tested.
 
@@ -81,13 +83,14 @@ A wrong finding costs the applicant an evening.
   No new findings.
 
 Delete what is wrong, narrow what is too broad, and keep what stands even if
-it is unpleasant. Before you delete a serious finding, open the passage
-yourself.
+it is unpleasant. You decide, not the second reader: open the passage
+yourself before you delete a serious finding. Correct the report itself, so
+that it has one valid version.
 
 ## 5. Write two pages for the applicant
 
 The report from step 3 is your working file; keep it in the folder. The
-applicant gets a Word file of **at most two pages, about 900 words**. Write
+applicant gets a Word file of **at most two pages, about 1,000 words**. Write
 plainly, as a colleague would, without marks, caps, codes or the names of
 these steps.
 
