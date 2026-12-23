@@ -1,25 +1,22 @@
 # ERC StG / CoG evaluation rubric — locked
 
-**Version:** 1.4
+**Version:** 1.5
 **Last verified against:** ERC Work Programme 2027 (Commission Decision
 C(2026) 4907, 20 July 2026); *Information for Applicants to the
 Starting and Consolidator Grant Calls*, version 11.0 (22 July 2026);
 *Guide for Peer Reviewers — Starting and Consolidator Grant Calls*,
-version 6.0 (30 September 2025), **Annex 1 "Evaluation Form" in
+version 7.0 (21 September 2026), **Annex 1 "Evaluation Form" in
 particular**; ERC Scientific Council position on AI in proposal
 preparation; *The use of AI in grant proposal evaluation — Guidelines
 for ERC panel members and remote reviewers* (23 March 2026); the
-ERC-2026-StG results and statistics (3 September 2026).
-**Verified on:** 2026-09-17.
+ERC-2026-CoG results and statistics (10 December 2026).
+**Verified on:** 2026-12-23.
 
-**Note on the reviewer-form source.** The *Guide for Peer Reviewers* at
-the URL in §11 is still v6.0, which is stamped for the Work Programme
-2026 calls. The Criterion 1 sub-question wording in §2 below is taken
-from the **2027** sources (Work Programme 2027 §1.6.5 and Information
-for Applicants v11.0), which carry a revised sub-question 1.2. Where
-the two differ, the 2027 wording governs, because that is the wording
-applied to the open calls. Re-check for a Guide v7.0 before the
-ERC-2027-StG deadline.
+**Note on the reviewer-form source.** The *Guide for Peer Reviewers*
+v7.0, for the 2027 calls, was published on 21 September 2026 and
+replaces v6.0. Its Annex 1 carries the same 2027 wording of the
+sub-questions as Work Programme 2027 §1.6.5 and Information for
+Applicants v11.0, so the three sources now agree.
 
 **This file is locked.** The Basic and Standard pre-reviews score
 against this rubric exactly as written. The Advanced pre-review (in
@@ -39,7 +36,7 @@ commit.
 ## 1. The single evaluation criterion
 
 > **"Scientific excellence is the sole criterion of evaluation."**
-> — *Guide for Peer Reviewers, v6.0, §2.1*
+> — *Guide for Peer Reviewers, v7.0, §2.1*
 
 The criterion is applied to two elements:
 
@@ -91,8 +88,8 @@ additional sub-questions apply only at Step 2:
 **Change introduced for the 2027 calls — read this before scoring.**
 Sub-question 1.2 gained a third clause, *"and is the proposed approach
 scientifically convincing?"*, and it applies **at Step 1 as well as at
-Step 2**. Earlier ERC forms, including the Guide for Peer Reviewers
-v6.0 stamped for the 2026 calls, carried only the two-clause version
+Step 2**. The forms for the 2026 calls and earlier (Guide for Peer
+Reviewers v6.0 and before) carried only the two-clause version
 (*"are the project's objectives ambitious and will it advance the
 frontier of knowledge?"*). The practical consequence: at Step 1, where
 only Part I and the CV are read, the **plausibility of the proposed
@@ -102,6 +99,13 @@ Synopsis that states an ambitious objective without an approach a
 generalist can find convincing is now weak on 1.2 itself, not merely
 exposed at Step 2. Do not treat approach quality as a Step-2-only
 concern.
+
+**How much detail is enough at Step 1 is left to each expert.** Guide
+for Peer Reviewers v7.0, §1.2 (p. 11): *"It is for the experts, as part
+of their scientific assessment, to determine for each proposal what
+level of detail is sufficient to properly assess the proposed scientific
+approach at step 1."* So no fixed amount of methodological detail in
+Part I is an ERC rule, and none should be presented as one.
 
 ### 2.3 On "high risk / high gain"
 
@@ -153,7 +157,7 @@ Good / Non-competitive*.
 
 **Two source divergences here, disclosed rather than resolved,
 because the ERC's own documents differ.** First, the top label:
-the *Guide for Peer Reviewers* v6.0 says *Outstanding*, while
+the *Guide for Peer Reviewers* v7.0 says *Outstanding*, while
 *Information for Applicants* v11.0 says *Exceptional* for the same
 top option. The remaining four are identical in both. This package
 uses *Outstanding*; a reader working from the applicant-facing
@@ -180,7 +184,14 @@ reproduction of the form, and the prompts say so where they emit it.
 | 2 | Good |
 | 1 | Non-competitive |
 
-Marks may be awarded in integers or halves.
+Marks may be awarded in integers or halves. The mark and the qualitative
+assessment of the PI are not communicated to the applicant; only the
+panel score is.
+
+A panel may decide that a proposal marked **3.5 or lower by all its
+reviewers** does not need to be discussed at the meeting (Guide v7.0,
+p. 11, footnote 17). This is an option for the panel, not a fixed
+cut-off.
 
 ### 4.2 Panel scores
 
@@ -217,7 +228,7 @@ step.
 
 | Section | Content | Page limit |
 |---|---|---|
-| B1 cover page | Abstract and (if applicable) cross-panel explanation. The abstract is typically about half a page; the cross-panel section takes the rest. | 1 page total |
+| B1 cover page | Abstract and (if applicable) cross-panel explanation. The abstract should be half a page and the same as in the submission form (Information for Applicants, p. 27). | keep to 1 page; not counted in the limit of Part I |
 | Extended Synopsis (Part I) | The scientific idea: state of knowledge, scientific question and objectives, overall approach or research strategy | up to 5 pages, refs not counted |
 | CV and Track Record | Personal details, up to 10 research outputs with brief explanation of relevance + PI contribution, peer recognition, additional context | up to 4 pages |
 
@@ -239,14 +250,35 @@ project; (3) present the overall approach or research strategy.
 
 | Section | Content | Page limit |
 |---|---|---|
-| Full Scientific Proposal (Part II) | Detailed explanation of project implementation: research methodology, work plan, risk assessment and mitigating measures, justification for the requested budget and resources, and any further necessary background not in Part I | up to 7 pages, refs not counted |
+| Full Scientific Proposal (Part II) | Detailed explanation of project implementation: research methodology, work plan, risk assessment and mitigating measures, and any further necessary background not in Part I. An explanation of resources and budget is **optional** here (see §5.3) | up to 7 pages, refs not counted |
 | Funding ID | Current grants and pending applications (NOT a complete funding record) | (administrative) |
 
 Note: the Information for Applicants (v11.0, p. 29) says **"Part II
 should not be a repetition of Part I"**, because the panel reads Parts I
 and II together at Step 2.
 
-### 5.3 Annexes (no page limit, but only what is asked for)
+### 5.3 Resources and Time Commitment (Part A — seen at Step 2 only)
+
+The detailed budget justification belongs **here, not in B2**. The
+Information for Applicants (v11.0, p. 28) says: *"While applicants are
+free to provide an explanation for the resources and the budget in this
+section [Part II], a detailed and exhaustive budget breakdown, justifying
+the resources requested, must be provided in the section specifically
+dedicated to Resources and Time Commitment (Part A, Section 'Budget')."*
+A Part II without a budget justification is therefore **not** a defect,
+but Part II must not contradict the Resources section.
+
+| Element | Where | Limit |
+|---|---|---|
+| Budget table | Part A, section "Budget" | (form) |
+| Resources: description and justification of the budget | Part A, text box under the budget table | 8,000 characters including spaces (Information for Applicants, p. 26); anything longer is cut off |
+| Working time on the project, and working time in the EU or Associated Countries | Part A, section "Other questions" | (form) |
+
+Work Programme 2027 (p. 25) sets the length of Resources and Time
+Commitment together at **up to two pages**. If the budget table and the
+description disagree, the budget table prevails.
+
+### 5.4 Annexes (no page limit, but only what is asked for)
 
 - Statement of support from the Host Institution.
 - Copy of PhD certificate (StG/CoG).
@@ -254,7 +286,7 @@ and II together at Step 2.
   clinical training, asylum, gender-based violence — 2026 expansion).
 - Ethical issues self-assessment (if applicable).
 
-### 5.4 What panel members and remote referees see
+### 5.5 What panel members and remote referees see
 
 - **Step 1:** Part B1 only. Panel members are generalists; they
   read B1 across the panel's proposals and write individual reviews.
@@ -279,6 +311,13 @@ Time commitment requirements: **StG ≥ 50%, CoG ≥ 40%** of working
 time on the project. **Minimum 50% of total working time** must be
 in an EU Member State or Associated Country. Unchanged for 2027.
 
+Maximum grant (Work Programme 2027, p. 15): **StG €1.5 million, CoG
+€2 million** for five years, less in proportion for shorter projects,
+including the 25% flat rate for indirect costs, which is not charged on
+subcontracting or internally invoiced goods and services. Additional funding of up to €1 million can be requested
+when it is necessary and justified (up to €2 million for a PI who moves
+from outside the EU and the Associated Countries).
+
 Extensions to the eligibility window are available for maternity,
 paternity and parental leave, long-term illness, national service,
 disability, clinical training (up to 4 years), major disasters,
@@ -286,8 +325,8 @@ asylum, and gender-based violence.
 
 ### 6.1 Submission and resubmission restrictions (Work Programme 2027)
 
-These are stated per Work Programme, not as a lifetime rule. Verbatim
-from Work Programme 2027 §1.4.3:
+These are stated per Work Programme, not as a lifetime rule. From Work
+Programme 2027 §1.4.3, verbatim where in quotation marks:
 
 - *"A Principal Investigator may have only one proposal to an ERC main
   grant call under evaluation at any given time"*;
@@ -297,9 +336,20 @@ from Work Programme 2027 §1.4.3:
 - *"A Principal Investigator who has held an ERC Starting Grant cannot
   apply for a Starting Grant call under the ERC Work Programme 2027"*;
   the same rule applies to Consolidator Grant holders and the
-  Consolidator call.
+  Consolidator call;
+- *"A Principal Investigator in one of the ERC main grants may not
+  submit another proposal for an ERC main grant, unless the existing
+  project ends in less than two years following the call deadline"*. This
+  is the one a Starting Grant holder moving to the Consolidator call has
+  to check;
+- an applicant selected for funding in a 2025 or 2026 main grant call who
+  is preparing the Grant Agreement may not apply for a 2027 main grant;
+- a researcher who served as a panel member for a 2025 call, or serves
+  for a 2027 call, may not apply to the 2027 call for the same type of
+  main grant.
 
-The Work Programme's own summary of the last point is broader — *"Principal
+The Work Programme's own summary of the rule on past Starting and
+Consolidator grantees is broader — *"Principal
 Investigators who have already held a Starting or a Consolidator Grant
 in the past will not be able to apply for the same type of grant"* — and
 the ERC states it reserves the right to modify these restrictions in
@@ -358,8 +408,11 @@ is the place to look if the URL above moves.)
   in the 1-page abstract / cross-panel explanation of B1.
 - Up to four ERC keywords can be selected by the applicant to best
   describe the field of the proposal.
-- Panel Chairs may reassign proposals between panels at the
-  beginning of evaluation if the panel-fit is judged wrong.
+- A proposal may be moved to a different panel at the beginning of the
+  evaluation, when the expertise it needs requires it, and only **with
+  the agreement of both panel chairs concerned** (Work Programme 2027,
+  p. 29; Guide v7.0, p. 8 and Annex 2). The applicant's own choice is the
+  starting point.
 - **Budget is allocated proportionally to demand**, so success rates
   are roughly equal across panels — there is no strategic advantage
   in choosing one panel over another. Choose the panel the work fits.
@@ -375,8 +428,11 @@ is the place to look if the URL above moves.)
   LS 1,261; grants: PE 169, SH 139, LS 113. Women: 172 of the 421
   grantees (~41%), from the statistics annex; the press release gives no
   gender figure.
-- **CoG 2026:** 3,060 applications received (call closed 13 January
-  2026); Step 2 results are scheduled for December 2026.
+- **CoG 2026** (results announced 10 December 2026): 3,060
+  applications, 2% fewer than in 2025; 309 grants → success rate ~10.1%.
+  Total funding €673 million. Applications by domain: PE 1,226,
+  SH 1,083, LS 751; grants: PE 124, SH 110, LS 75. Women: 38.5% of the
+  grantees.
 - Leading host countries for StG 2026 grants: Germany 89, UK 47,
   France 38, Switzerland 36, Netherlands 33.
 
@@ -470,7 +526,7 @@ is preparing for.
 
 | Call | Opened | Submission deadline |
 |---|---|---|
-| Starting Grants (ERC-2027-StG) | 22 July 2026 | **14 October 2026** |
+| Starting Grants (ERC-2027-StG) | 22 July 2026 | 14 October 2026 (closed) |
 | Consolidator Grants (ERC-2027-CoG) | 24 September 2026 | **12 January 2027** |
 
 Dates are provisional in the ERC's own terms: the ERCEA Director may
@@ -493,7 +549,7 @@ and Consolidator Grants only. Its first call (ERC-2026-PLUS) closed on
 
 - **ERC Work Programme 2027** (C(2026) 4907, 20 July 2026) — source for §6, §6.1, §10, and the panel structure annex: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2027/wp_horizon-erc-2027_en.pdf
 - **Information for Applicants — StG/CoG, v11.0 (22 July 2026)** — **verbatim source of the Criterion 1 and Criterion 2 sub-questions in §2 and §3 above**, and of §5: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/information-for-applicants_he-erc-stg-cog_en.pdf
-- Guide for Peer Reviewers — StG/CoG Calls, v6.0 (30 Sep 2025), Annex 1 "Evaluation Form" — source for the reviewer form mechanics in §4; **stamped for the 2026 calls, so its sub-question 1.2 is one revision behind** (see the note at the top of this file): https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/experts/guide-for-peer-reviewers_he-erc-stg-cog_en.pdf
+- **Guide for Peer Reviewers — StG/CoG Calls, v7.0 (21 September 2026)**, for the 2027 calls, Annex 1 "Evaluation Form" — source for the reviewer form mechanics in §4 and the Step-1 level-of-detail rule in §2; the URL always serves the current version: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/experts/guide-for-peer-reviewers_he-erc-stg-cog_en.pdf
 - **The use of AI in grant proposal evaluation — Guidelines for ERC panel members and remote reviewers (23 March 2026)** — verbatim source of the two principles in §9: https://erc.europa.eu/system/files/2026-03/Use-AI-grant-proposal-evaluation.pdf
 - Current position of the ERC Scientific Council on AI (applicant side): https://erc.europa.eu/news-events/news/current-position-erc-scientific-council-ai
 - ERC clarifies limits on AI use in grant evaluation (reviewer rule): https://erc.europa.eu/news-events/news/erc-clarifies-limits-ai-use-grant-evaluation
@@ -501,6 +557,7 @@ and Consolidator Grants only. Its first call (ERC-2026-PLUS) closed on
 - ERC Starting Grant page: https://erc.europa.eu/apply-grant/starting-grant
 - ERC Consolidator Grant page: https://erc.europa.eu/apply-grant/consolidator-grant
 - StG 2026 results (3 September 2026): https://erc.europa.eu/news-events/news/erc-2026-starting-grants-results ; statistics annex: https://erc.europa.eu/system/files/2026-09/erc-2026-stg-statistics.pdf
+- CoG 2026 results (10 December 2026): https://erc.europa.eu/news-events/news/erc-2026-consolidator-grants-results ; statistics: https://erc.europa.eu/system/files/2026-12/erc-2026-cog-statistics.pdf
 - ERC Plus 2026 applications: https://erc.europa.eu/news-events/news/applications-erc-plus-grants-facts-and-figures
 - ERC document library (use this if any URL above moves): https://erc.europa.eu/support/document-library
 
@@ -513,6 +570,19 @@ Peer Reviewers** — that is the single most critical source.
 
 ## 12. Changelog
 
+- **v1.5 (2026-12-23):** Re-verified against the **Guide for Peer
+  Reviewers v7.0** (21 September 2026), read in full, together with the
+  unchanged Work Programme 2027 and Information for Applicants v11.0. No
+  sub-question, scoring scale, eligibility window, resubmission row or
+  score cap changed. Corrections: (1) the detailed budget justification
+  was listed as content of Part II; it belongs in Part A, Resources and
+  Time Commitment (up to two pages), and is optional in Part II — new
+  §5.3; (2) §7 said that panel chairs may reassign a proposal, without
+  the condition that both chairs must agree. Additions: (3) §2 records
+  that each expert decides how much detail is sufficient at Step 1;
+  (4) §4.1 records the option not to discuss a proposal marked 3.5 or
+  lower by all reviewers; (5) §6 gained the maximum grant and §6.1 the restrictions on
+  current grant holders and panel members; (6) §8 has the ERC-2026-CoG results.
 - **v1.4 (2026-09-17):** Currency check against the ERC sources
   published since v1.3. The rules did not change: the Guide for Peer
   Reviewers is still v6.0, the Information for Applicants still v11.0,

@@ -6,6 +6,45 @@ versioning is loose, with minor bumps for prompt or rubric content
 changes and patch bumps for documentation and behaviour adjustments
 that do not change the locked rubric.
 
+## [0.5.0] — 2026-12-23
+
+**A route for people who use Claude Code or Codex, and a check against the
+ERC's new Guide for Peer Reviewers.**
+
+New in [`agent/`](agent/): one sentence is enough to start the pre-review
+in Claude Code or Codex. The agent uses the same prompt, but it also opens
+the PDF or Word files, counts pages, adds up the budget, looks for numbers
+that differ between the parts, and checks every quote against the draft
+with a small script (`check.py`). A second reader then tries to show that
+the findings are wrong, and those that are get deleted. The report is two
+pages in Word. So far tried on one synthetic proposal, in Claude only, not
+yet in Codex. The debate between Claude and
+Codex in `advanced/` stays as it was, but we no longer suggest starting
+there.
+
+Corrected after reading the Guide for Peer Reviewers v7.0 (21 September
+2026). The package still named v6.0 as current. The evaluation questions,
+eligibility windows and resubmission rules it gives were right and did not
+change. Two things were wrong:
+
+- The detailed budget justification was described as part of B2. The ERC
+  asks for it in Part A, Resources and Time Commitment, at most two
+  pages; in B2 it is optional. The Basic prompt (v1.10) no longer sends
+  applicants to write one in B2. It still checks that the figures given
+  add up.
+- Panel chairs were said to be able to reassign a proposal. Both chairs
+  concerned have to agree.
+
+The rubric (v1.5) also records that each expert decides how much detail
+is enough at Step 1, that a panel may skip discussion of proposals
+marked 3.5 or lower by all reviewers, the restrictions on current grant
+holders and panel members, the maximum grants, and the ERC-2026-CoG results (309 grants from
+3,060 applications).
+
+The README and the page now say that a safety filter of the provider
+sometimes refuses drafts in biology and medicine. This happened with our
+own synthetic drafts.
+
 ## [0.4.2] — 2026-09-22
 
 **Basic prompt v1.9: the draft is the evidence in every turn.** The

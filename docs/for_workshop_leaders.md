@@ -113,8 +113,8 @@ open an Issue immediately. That is a release-blocking failure.
 ## Verification
 
 The rubric was last verified against the official ERC documents on
-2026-09-17, against Work Programme 2027 and *Information for
-Applicants* v11.0. Before recommending the tool in any cycle, check
+2026-12-23, against Work Programme 2027, *Information for
+Applicants* v11.0 and the *Guide for Peer Reviewers* v7.0. Before recommending the tool in any cycle, check
 the ERC news page for a new Work Programme rather than relying on
 this stamp: Work Programme 2027 was adopted on 20 July 2026 and the
 Starting Grant call opened two days later, so a rubric verified in

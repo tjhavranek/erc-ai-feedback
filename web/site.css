@@ -183,6 +183,7 @@ code { font-size: .88em; background: var(--code-bg); border: 1px solid var(--lin
   margin: 4px 0 0; padding: 12px 14px; background: var(--code-bg); border: 1px solid var(--line); border-radius: 10px;
   font-size: 13px; line-height: 1.5; overflow-x: auto; white-space: pre;
 }
+.labels + p { margin-top: 1rem; }
 .maturity { color: var(--muted); font-style: italic; }
 
 /* good to know */

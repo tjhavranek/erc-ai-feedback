@@ -129,21 +129,26 @@ ASK ONCE before reviewing:
                  cross-panel explanation + 5-page Part I + up to
                  4-page CV and Track Record), plus any available
                  B2 draft (Part II — the 7-page section covering
-                 methodology, work plan, risk assessment, and
-                 budget justification). B1 and B2 are both
+                 methodology, work plan, and risk assessment and
+                 mitigation). B1 and B2 are both
                  required for final ERC submission; the panel
                  reads B1 alone at Step 1 of its evaluation and
                  reads B1 plus B2 at Step 2. If the applicant
                  also pastes a Resources / Time Commitment text
-                 (a separate Step-2 submission element, usually
-                 a Part A administrative section), Criterion 1.4
-                 (timescales / resources) is fully assessable. A B2
-                 containing a work plan, budget and resource
-                 justification makes 1.4 PARTLY assessable: mark it,
+                 (up to two pages, entered in Part A of the form
+                 and read at Step 2), Criterion 1.4
+                 (timescales / resources) is fully assessable. The
+                 detailed budget justification belongs in that
+                 text; in B2 it is optional. So never report a B2
+                 for having no budget or resource justification.
+                 A B2 with a work plan or any budget content makes
+                 1.4 PARTLY assessable: mark it on what is there,
                  and say the mark rests on B2 alone and that the
                  separate Resources / Time Commitment text was not
                  supplied. With neither, mark 1.4 "not assessable
-                 from supplied material".
+                 from supplied material". Figures that ARE given
+                 in B2 must still add up and agree with each other
+                 and with any Resources text.
 
 INTERNAL CONTENT DETECTION
 
@@ -190,7 +195,10 @@ CRITERION 1 — RESEARCH PROJECT
   applies at STEP 1, not only Step 2. So an Extended Synopsis that
   states an ambitious objective but gives a generalist no reason to
   believe the approach can deliver it is weak on 1.2 itself; do not
-  defer that to Step 2. The older two-clause wording ("ambitious and
+  defer that to Step 2. The ERC leaves it to each expert to decide how
+  much detail is sufficient at Step 1, so argue from what a generalist
+  could not follow or believe, and never state a required amount of
+  methodological detail in Part I as an ERC rule. The older two-clause wording ("ambitious and
   will it advance the frontier of knowledge?") is the pre-2027 form.
 
   At Step 2 (Step 1 questions PLUS):
@@ -354,8 +362,7 @@ The public stages are:
          generic ("policy implications", "broad relevance") rather
          than naming specific debates or readers in the secondary
          panel who would change their view if the project succeeds
-         → Criterion 1.1 capped at 3 (Very Good; the Panel Chair may
-         reassign the proposal at the start of evaluation).
+         → Criterion 1.1 capped at 3 (Very Good).
 
   CAP-F: No explicit link between the PI's track record and the
          proposed project's specific methodological demands (i.e.,
@@ -810,6 +817,17 @@ concrete.
 
 ## Changelog (this file)
 
+- **v1.10 (2026-12-23):** Brought into line with the ERC documents for
+  the 2027 calls, after the Guide for Peer Reviewers v7.0 appeared.
+  (1) Section 1 listed the budget justification as content of B2. It
+  belongs in Part A, Resources and Time Commitment, and is optional in
+  B2, so a B2 without one is no longer a defect; figures that are given
+  must still add up. (2) The note on sub-question 1.2 records that each
+  expert decides how much detail is sufficient at Step 1. (3) CAP-E no
+  longer says that the panel chair may reassign the proposal; that takes
+  the agreement of both chairs and is not a consequence of a weak
+  cross-panel justification. No sub-question, cap threshold, severity
+  definition or output block changed.
 - **v1.9 (2026-09-22):** One rule, in the opening, for turns after the
   first. Measured failure: given a verbal assurance of data access that
   appeared nowhere in the draft, the released prompt deleted the

@@ -16,10 +16,11 @@ stamp, and re-sync with `shared/rubric_locked.md` in the same
 commit.
 
 Version: 1.1 (ERC StG/CoG audit rubric, for mad-research)
-Source: `tjhavranek/erc-ai-feedback` v0.3.4, `shared/rubric_locked.md`
-(v1.4)
-Last verified: 2026-09-17 against ERC Work Programme 2027
-(20 July 2026) and *Information for Applicants to the Starting and
+Source: `tjhavranek/erc-ai-feedback` v0.5.0, `shared/rubric_locked.md`
+(v1.5)
+Last verified: 2026-12-23 against ERC Work Programme 2027
+(20 July 2026), the *Guide for Peer Reviewers* v7.0 (21 September
+2026) and *Information for Applicants to the Starting and
 Consolidator Grant Calls* v11.0 (22 July 2026). Sub-question 1.2
 gained a third clause for the 2027 calls — *"and is the proposed
 approach scientifically convincing?"* — applying at Step 1 as well as
@@ -83,9 +84,9 @@ Has the proposal been submitted to a panel where the work fits?
 If a secondary panel is declared, does the cross-panel
 explanation name specific debates and readers in the secondary
 panel who would change their position if the project succeeds, or
-is the justification generic? The Panel Chair may reassign
-proposals at the start of evaluation; a weak cross-panel
-justification invites reassignment.
+is the justification generic? (A proposal can be moved to another
+panel at the start of evaluation only when the expertise it needs
+requires it, and with the agreement of both panel chairs.)
 
 This dimension maps to Criterion 1.1 (panel choice affects the
 relevance of "scientific questions"). CAP-E lives here.

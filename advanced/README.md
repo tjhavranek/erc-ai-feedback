@@ -1,5 +1,9 @@
 # Advanced pre-review (Claude Code + Codex CLI via mad-research)
 
+If you use Claude Code or Codex, start with [`../agent/`](../agent/), which
+needs no setup and one provider. This directory has the older route, a
+debate between the two.
+
 A three-stream adversarial pre-review using
 [`tjhavranek/mad-research`](https://github.com/tjhavranek/mad-research),
 the Claude Code skill that runs Claude and Codex together on a
@@ -8,8 +12,8 @@ most of that is the agents working in the background.
 
 ## When to use Advanced
 
-Use Advanced if you already use Claude Code and you have Codex CLI
-installed (or are willing to install it once). Advanced runs three
+Use Advanced only as a further check after `agent/` or Basic, if you have
+both Claude Code and Codex CLI. Advanced runs three
 parallel role streams against the draft, anonymises them, has Codex
 synthesise the result against the ERC rubric, and produces a
 single memo with quote-grounded findings and a "points rejected"
@@ -38,7 +42,7 @@ question is open here. It is not a reason to expect Advanced to do
 better.
 
 The practical reading is the one the paper gives: start with the single
-pass, which in this package is the Basic pre-review. Advanced is a
+pass, which in this package is the Basic pre-review or `agent/`. Advanced is a
 cross-check to run afterwards, and there is no evidence at present that
 it returns a better critique for the extra time and the second provider.
 

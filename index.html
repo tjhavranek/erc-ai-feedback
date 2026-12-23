@@ -105,7 +105,7 @@
 
   <section class="others" aria-labelledby="others-h">
     <h2 id="others-h">After the pre-review</h2>
-    <p class="intro">Standard and Advanced cost more of your time and are cross-checks on a draft that has already been through the pre-review.</p>
+    <p class="intro">All of this is optional. If you use Claude Code or Codex, you can start with the last row instead of the chatbot.</p>
 
     <details class="row" id="standard">
       <summary><h3 class="row-title">Standard: three roles in one chat</h3><span class="row-meta">A more thorough pass with the same model · 20 to 30 minutes</span></summary>
@@ -193,11 +193,16 @@
       </div>
     </details>
 
-    <details class="row row-quiet" id="advanced">
-      <summary><h3 class="row-title">Advanced: Claude Code and Codex</h3><span class="row-meta">Experimental · manual setup · sends the draft to two providers</span></summary>
+    <details class="row" id="advanced">
+      <summary><h3 class="row-title">With Claude Code or Codex</h3><span class="row-meta">The agent opens your files, counts, adds up and checks its own quotes</span></summary>
       <div class="row-body">
-        <p>It runs the <a href="https://github.com/tjhavranek/mad-research">mad-research</a> protocol against the same rubric in Claude Code and the Codex CLI. It takes thirty to forty-five minutes, has not been verified end to end, and is the only option that sends your draft to two providers.</p>
-        <p>In a pre-registered study by this package’s authors (<a href="https://arxiv.org/abs/2607.14713">Havránek and Iršová, 2026</a>, not yet peer-reviewed), the authors of 44 published economics meta-analyses preferred a single pass by one frontier model to the debate protocol Advanced adapts. Grant proposals were not tested. On six proposals to a UK funder, an unrelated group found that a council of AI personas did no better than a single pass (<a href="https://arxiv.org/abs/2603.08281">Thorne and others, 2026</a>, a preprint), so there is no evidence that Advanced does better. <a href="https://github.com/tjhavranek/erc-ai-feedback/blob/main/advanced/README.md">Setup</a>.</p>
+        <p>Put your draft in a folder (PDF or Word is fine), open Claude Code or Codex there, and write:</p>
+        <pre class="labels">Check my ERC proposal using the tool by Irsova and Havranek:
+https://github.com/tjhavranek/erc-ai-feedback
+Follow agent/SKILL.md. My stage is: Part I + CV.</pre>
+        <p>You get two pages in Word: what to fix first, what else to fix, which numbers do not agree, and what to ask a colleague. The agent uses the same prompt as above. It also counts pages, adds up the budget, checks each quote against your draft, and has a second reader try to show that the findings are wrong. It does not change your files or write proposal text.</p>
+        <p>The company that runs the model receives your draft, so switch off training first, as in step 2. <span class="maturity">So far tried on one synthetic proposal, in Claude only, not yet in Codex.</span></p>
+        <p>There is also <a href="https://github.com/tjhavranek/erc-ai-feedback/blob/main/advanced/README.md">an older route</a> in which Claude and Codex debate your draft and both companies receive it. We would not start there: in <a href="https://arxiv.org/abs/2607.14713">our own experiment</a> (a preprint), authors of economics papers preferred a single pass to such a debate. Grant proposals were not tested.</p>
       </div>
     </details>
   </section>
@@ -207,6 +212,7 @@
     <ul role="list">
       <li>It covers Starting and Consolidator Grants only, not Advanced, Synergy, Proof of Concept or ERC Plus. It reviews English drafts only. That is a limit of this tool, not an ERC rule.</li>
       <li>It does not judge novelty in your field, panel strategy or interview credibility, and models miss field-specific problems with confidence.</li>
+      <li>If you work in biology or medicine, the chatbot may refuse to review the draft. That is an automatic safety filter of the company that runs it, and it says nothing about your proposal. If it happens, rely on a colleague from your field instead.</li>
       <li>The ERC changes its rules every year. <span id="rubric-line">The rubric behind the prompt lists its sources and when it was last verified</span> in <a href="https://github.com/tjhavranek/erc-ai-feedback/blob/main/shared/rubric_locked.md">shared/rubric_locked.md</a>.</li>
       <li id="leaders">If you run a workshop: by default the applicant runs the pre-review and brings the draft, the critique and up to three findings for your judgement. Running it on someone else’s draft needs their explicit consent and your institution’s approval, with training off. Where the AI and a human reader disagree on a high-severity finding, the human view wins. <a href="https://github.com/tjhavranek/erc-ai-feedback/blob/main/docs/for_workshop_leaders.md">Note for workshop leaders</a>.</li>
     </ul>

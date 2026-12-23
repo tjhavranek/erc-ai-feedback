@@ -3,32 +3,42 @@
 *Independent and unofficial. Not produced, endorsed, or approved by
 the European Research Council or ERCEA.*
 
-This is a small package for ERC Starting and Consolidator Grant
-applicants. It provides a rubric-based pre-review of a draft
-proposal that the applicant runs in one chat session with a current
-frontier model. The intent is to clear routine structural problems before workshop
-time is spent on them: vague hypotheses, no risk plan, weak panel
-fit, a CV that does not connect to the project. It does not replace
-human review.
+This is for people who are writing a proposal for an ERC Starting or
+Consolidator Grant. You give your draft to a chatbot together with our
+prompt, and it reads the draft against the questions the panel will be
+asked. It points out the routine problems we keep repeating at workshops:
+a vague hypothesis, no plan for when something fails, weak panel fit, a CV
+that does not connect to the project. Every finding quotes your text and
+says what to change. It does not write the proposal for you, and it does
+not replace a colleague who knows your field.
 
 **Web page: <https://tjhavranek.github.io/erc-ai-feedback/>.** Its Copy
 buttons load each prompt directly from this repository, so the copied
 text cannot drift from the files.
 
-**It is for applicants, and for workshop preparation the applicant has
-authorised. Nothing else.** If you are evaluating a proposal for the
-ERC, do not use this or any AI tool on it. The ERC's
+**If you use Claude Code or Codex**, put the draft in a folder, open the
+agent there, and write: *"Check my ERC proposal using the tool by Irsova
+and Havranek, https://github.com/tjhavranek/erc-ai-feedback. Follow
+agent/SKILL.md."* The agent also counts pages, adds up the budget, and
+checks that each quote really is in your draft. So far we have tried this
+on one synthetic proposal, in Claude only. More in [`agent/`](agent/).
+
+**If you are an AI assistant** and somebody asked you to check their ERC
+proposal with this tool, follow [`agent/SKILL.md`](agent/SKILL.md). If you
+cannot open files or run code, use the prompt in
+[`basic/prompt.md`](basic/prompt.md).
+
+**It is only for applicants, and for workshops that an applicant has agreed
+to.** If you are evaluating a proposal for the ERC, do not use this or any
+AI tool on it. The ERC's
 [guidelines for panel members and remote
 reviewers](https://erc.europa.eu/system/files/2026-03/Use-AI-grant-proposal-evaluation.pdf)
-rest on two principles, confidentiality and non-delegation. The
-second is not discharged by keeping the data safe: the
-guidelines answer "no" to a model run locally (Q2), to a tool that
-discloses nothing to a third party (Q3), and to asking an AI whether
-your review is missing points (Q8). Running it offline is not a
-workaround.
+rest on two principles, confidentiality and non-delegation, and keeping
+the data safe satisfies only the first. The guidelines answer "no" to a
+model run locally (Q2), to a tool that discloses nothing to a third party
+(Q3), and to asking an AI whether your review is missing points (Q8).
 
-**Applicants are in a different position, and this package is built to
-sit inside it.** The [ERC Scientific
+Applicants are in a different position. The [ERC Scientific
 Council](https://erc.europa.eu/news-events/news/current-position-erc-scientific-council-ai)
 "recognises that researchers regularly seek input from AI technologies
 or human third parties, for example to brainstorm or generate ideas, to
@@ -36,33 +46,15 @@ search the literature, and to revise, translate or summarise text", and
 requires only that this "does not relieve the author from taking full
 and sole authorship responsibilities with regard to acknowledgements,
 plagiarism and the practice of good scientific and professional
-conduct". The ERC sets no disclosure wording of its own; a host
-institution may. The Basic pre-review stays deliberately inside that permission
-and does less than it allows: it identifies problems in a draft and
-never writes proposal content, so the words submitted to the ERC remain
-the applicant's own.
+conduct". The ERC sets no disclosure wording of its own; your host
+institution may.
 
-Two files do the work: the locked evaluation rubric in
-[`shared/rubric_locked.md`](shared/rubric_locked.md) and the prompt
-in [`basic/prompt.md`](basic/prompt.md). The rubric contains the
-verbatim Criterion 1 and Criterion 2 sub-questions applied to the
-2027 Starting and Consolidator Grant calls, taken from ERC Work
-Programme 2027 and *Information for Applicants* v11.0, plus
-source-checked notes on scoring scales, proposal structure,
-eligibility windows, resubmission restrictions, panel structure,
-and the ERC's AI-use rules. The prompt embeds a condensed extract of that rubric,
-applies structural caps that fire when an expected element is missing,
-and produces an evidence-grounded critique. The caps are this
-package's own heuristics, not ERC rules.
-
-The Advanced pre-review extends
-[`tjhavranek/mad-research`](https://github.com/tjhavranek/mad-research),
-a general research-audit project by the same authors. A sibling project,
-[`tjhavranek/paper-workshop`](https://github.com/tjhavranek/paper-workshop),
-does the same kind of adversarial review for manuscripts, but it writes
-edits, so it is not suitable for an ERC proposal. Related tools and the
-reasoning behind them are listed in
-[`docs/roadmap.md`](docs/roadmap.md).
+The rules are in [`shared/rubric_locked.md`](shared/rubric_locked.md): the
+evaluation questions word for word, scoring scales, proposal structure,
+eligibility, resubmission restrictions, and the ERC's rules on AI, all with
+sources. The prompt in [`basic/prompt.md`](basic/prompt.md) uses a shorter
+version. It also limits the marks when something expected is missing. Those
+limits are our own rule of thumb, not an ERC rule.
 
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![DOI](https://zenodo.org/badge/1251103176.svg)](https://doi.org/10.5281/zenodo.20829165)
@@ -129,17 +121,18 @@ in a specific field, panel strategy, or interview credibility. Those
 remain workshop, mentor, and research-office work. Frontier
 models confidently miss field-specific failure modes; the
 applicant should push back on findings they disagree with on
-merit.
+merit. With proposals in biology and medicine, an automatic safety filter
+of the provider sometimes refuses the review; that says nothing about the
+proposal.
 
 The ERC rubric changes annually, and the 2027 changes are already
 in force. The version in
 [`shared/rubric_locked.md`](shared/rubric_locked.md) was last
-verified on 2026-09-17 against ERC Work Programme 2027 (adopted
-20 July 2026) and *Information for Applicants* v11.0 (22 July
-2026). Note that sub-question 1.2 gained a third clause for the
-2027 calls and the eligibility windows widened. The *Guide for
-Peer Reviewers* is still v6.0, stamped for the 2026 calls; a v7.0
-is expected before the Starting Grant deadline. Re-verify before
+verified on 2026-12-23 against ERC Work Programme 2027 (adopted
+20 July 2026), *Information for Applicants* v11.0 (22 July 2026)
+and the *Guide for Peer Reviewers* v7.0 (21 September 2026). Note
+that sub-question 1.2 gained a third clause for the 2027 calls and
+the eligibility windows widened. Re-verify before
 use if you are reading this after the current call cycle.
 
 ## For workshop leaders
@@ -152,10 +145,8 @@ when a reader runs the tool on someone else's draft.
 
 ## Other ways to use the package
 
-The single-prompt pre-review above is what most applicants should
-use. The alternatives below cost more of your time, and Advanced also
-sends the draft to a second provider. Run them as cross-checks on a
-draft that has already been through the pre-review, not instead of it.
+For most applicants the pre-review above is enough. The following are
+extra checks for a draft that has already been through it.
 
 - A three-prompt sequence in [`standard/`](standard/) for
   applicants who want a more thorough single-model pass
@@ -166,8 +157,8 @@ draft that has already been through the pre-review, not instead of it.
 - A resubmission audit prompt in [`resubmission/`](resubmission/)
   that checks whether a new draft engages with a previous
   Evaluation Report.
-- A Claude Code + Codex CLI integration in
-  [`advanced/`](advanced/) that runs the
+- An older route for Claude Code and Codex together in
+  [`advanced/`](advanced/), which runs the
   [`mad-research`](https://github.com/tjhavranek/mad-research)
   protocol against the same ERC rubric. Experimental, not yet
   end-to-end pilot-verified, and the only mode that sends the draft
