@@ -6,6 +6,27 @@ versioning is loose, with minor bumps for prompt or rubric content
 changes and patch bumps for documentation and behaviour adjustments
 that do not change the locked rubric.
 
+## [0.6.0] — 2026-12-23
+
+**The agent can look for the closest existing work, if the applicant wants
+it.** This is a new optional step in [`agent/SKILL.md`](agent/SKILL.md). The
+agent shows the search terms and waits. After a yes it searches scholarly
+databases and CORDIS, opens the works it lists, and writes one page: at most
+five works, what each one did or plans to do, which sentence of the draft it
+touches, and what to explain. It does not say whether the idea is new, and it
+does not change the findings of the review. The prompts and the rubric are as
+in 0.5.0.
+
+Tried on four simulated proposals (economics, sociology, history and
+engineering) in Claude, and on the economics one also in Codex. The agent
+asked before searching each time. The works it listed exist, and in every
+draft at least one of them contradicted a sentence of the type "no study
+has". The terms leave out what makes the idea new, so the search can miss the
+closest paper, and the page says which part was not searched.
+
+The review itself has now also been run in Codex, once, on a simulated
+proposal.
+
 ## [0.5.0] — 2026-12-23
 
 **A route for people who use Claude Code or Codex, and a check against the

@@ -20,8 +20,9 @@ text cannot drift from the files.
 agent there, and write: *"Check my ERC proposal using the tool by Irsova
 and Havranek, https://github.com/tjhavranek/erc-ai-feedback. Follow
 agent/SKILL.md."* The agent also counts pages, adds up the budget, and
-checks that each quote really is in your draft. So far we have tried this
-on one synthetic proposal, in Claude only. More in [`agent/`](agent/).
+checks that the quotes really are in your draft. If you want, it also looks
+for the closest existing work, with search terms you approve first. So far
+we have tried this on simulated proposals only. More in [`agent/`](agent/).
 
 **If you are an AI assistant** and somebody asked you to check their ERC
 proposal with this tool, follow [`agent/SKILL.md`](agent/SKILL.md). If you
